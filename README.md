@@ -1,0 +1,1 @@
+# Full-Stack-Datascience-generative-ai-course-1st-assignment
